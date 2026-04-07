@@ -1,0 +1,487 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0489433FEC73DF7AE5DC2F25 /* FloatingWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = D29B566882962FED9BC4F070 /* FloatingWindow.swift */; };
+		1F2A68E9CD873473C2C4F2B0 /* PermissionRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8E00F0E361834F84C8876D8 /* PermissionRequest.swift */; };
+		2810C4BBC4D56F88DC5EE664 /* HUDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F06AE840734CBEE46B11C3E /* HUDView.swift */; };
+		306CFDB7B175B2855FAF894B /* DecorationNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 527E5310E321884773694485 /* DecorationNode.swift */; };
+		3873B1A4F76221E153F7AB3C /* PermissionServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 240B03CC81647F182E7FEFD4 /* PermissionServer.swift */; };
+		688C1864D1A7D5D8AEBF5EA3 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0C49C42DB738CFEACF68AB9 /* GameState.swift */; };
+		695C80242A8A60DFE4B24D59 /* SpeechBubbleNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B886B8E4438730EDF53548 /* SpeechBubbleNode.swift */; };
+		A166651171B19C773662F318 /* PermissionResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACD68E40452A8E825CFE794F /* PermissionResponse.swift */; };
+		A3AA3B7773E6C59751BC671F /* ClawdAquariumApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4329546DEF6B4A476C16343 /* ClawdAquariumApp.swift */; };
+		AFE3F32F7A5C53CA1B84708F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0E6BDE510E53BE437CD7CE38 /* Assets.xcassets */; };
+		BF6EFD7A9517AB24604D07B4 /* Agent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FEEF5648FB0E67B9D8FAFB8 /* Agent.swift */; };
+		CBFFCBD15D437C947630C518 /* ClawdFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 030795524CA111AD19A5C035 /* ClawdFactory.swift */; };
+		D4659DCFEBD75A701EC0378F /* RewardCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F7CA4DBD4361E86BF6CB91C /* RewardCalculator.swift */; };
+		E4AD999132C8E0E352BF3079 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC9EB51F96D2AD3AE0E0D72E /* main.swift */; };
+		E561566089BCAAA43ED2C298 /* ShopItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49C945161370791F84D3AF25 /* ShopItem.swift */; };
+		E74B12E64364DBF3213F3DED /* ClawdNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 400937E2227B2285DC1840B3 /* ClawdNode.swift */; };
+		F03C96BB3E2C13D10CE1F349 /* AquariumScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FD80B7979CFF03F536431B7 /* AquariumScene.swift */; };
+		F3E744B75D9EC24E1E2FEC2E /* ShopView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCBEF7C43DCB415DF1C5EC0B /* ShopView.swift */; };
+		F43B1124897DF40364B8FA83 /* AquariumContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FED08FDA6E51035CE598B0AC /* AquariumContainerView.swift */; };
+		F9077E82D2ED9872CD6AEA96 /* PermissionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E48A0D411217374A99D95DA /* PermissionDetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		030795524CA111AD19A5C035 /* ClawdFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClawdFactory.swift; sourceTree = "<group>"; };
+		0E6BDE510E53BE437CD7CE38 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1FEEF5648FB0E67B9D8FAFB8 /* Agent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Agent.swift; sourceTree = "<group>"; };
+		240B03CC81647F182E7FEFD4 /* PermissionServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionServer.swift; sourceTree = "<group>"; };
+		31CBD4EB405B88227E347AB7 /* ClawdAquarium.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ClawdAquarium.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F06AE840734CBEE46B11C3E /* HUDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HUDView.swift; sourceTree = "<group>"; };
+		400937E2227B2285DC1840B3 /* ClawdNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClawdNode.swift; sourceTree = "<group>"; };
+		44B886B8E4438730EDF53548 /* SpeechBubbleNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechBubbleNode.swift; sourceTree = "<group>"; };
+		49C945161370791F84D3AF25 /* ShopItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopItem.swift; sourceTree = "<group>"; };
+		527E5310E321884773694485 /* DecorationNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecorationNode.swift; sourceTree = "<group>"; };
+		5F7CA4DBD4361E86BF6CB91C /* RewardCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RewardCalculator.swift; sourceTree = "<group>"; };
+		7E48A0D411217374A99D95DA /* PermissionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionDetailView.swift; sourceTree = "<group>"; };
+		7FD80B7979CFF03F536431B7 /* AquariumScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AquariumScene.swift; sourceTree = "<group>"; };
+		A0C49C42DB738CFEACF68AB9 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		ACD68E40452A8E825CFE794F /* PermissionResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionResponse.swift; sourceTree = "<group>"; };
+		BCBEF7C43DCB415DF1C5EC0B /* ShopView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopView.swift; sourceTree = "<group>"; };
+		CDB89A3A6BEE17DAF8A7C2BB /* ClawdGateway */ = {isa = PBXFileReference; includeInIndex = 0; path = ClawdGateway; sourceTree = BUILT_PRODUCTS_DIR; };
+		D29B566882962FED9BC4F070 /* FloatingWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingWindow.swift; sourceTree = "<group>"; };
+		D4329546DEF6B4A476C16343 /* ClawdAquariumApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClawdAquariumApp.swift; sourceTree = "<group>"; };
+		EC9EB51F96D2AD3AE0E0D72E /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		F38CFBD914BF78D915921763 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F8E00F0E361834F84C8876D8 /* PermissionRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionRequest.swift; sourceTree = "<group>"; };
+		FED08FDA6E51035CE598B0AC /* AquariumContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AquariumContainerView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1A8150C2A7D049ED319433E4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1FEEF5648FB0E67B9D8FAFB8 /* Agent.swift */,
+				A0C49C42DB738CFEACF68AB9 /* GameState.swift */,
+				F8E00F0E361834F84C8876D8 /* PermissionRequest.swift */,
+				ACD68E40452A8E825CFE794F /* PermissionResponse.swift */,
+				49C945161370791F84D3AF25 /* ShopItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2BD8719B8EC82AB8D1347384 /* ClawdGateway */ = {
+			isa = PBXGroup;
+			children = (
+				EC9EB51F96D2AD3AE0E0D72E /* main.swift */,
+			);
+			path = ClawdGateway;
+			sourceTree = "<group>";
+		};
+		52F56EA60DC05D1EA8821F21 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				030795524CA111AD19A5C035 /* ClawdFactory.swift */,
+				240B03CC81647F182E7FEFD4 /* PermissionServer.swift */,
+				5F7CA4DBD4361E86BF6CB91C /* RewardCalculator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		624CDC447D400445F3CE0B57 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FED08FDA6E51035CE598B0AC /* AquariumContainerView.swift */,
+				3F06AE840734CBEE46B11C3E /* HUDView.swift */,
+				7E48A0D411217374A99D95DA /* PermissionDetailView.swift */,
+				BCBEF7C43DCB415DF1C5EC0B /* ShopView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		65462E41BFE496185CBB7D16 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D4329546DEF6B4A476C16343 /* ClawdAquariumApp.swift */,
+				D29B566882962FED9BC4F070 /* FloatingWindow.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		86C1274C9E18B033BD98A805 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				31CBD4EB405B88227E347AB7 /* ClawdAquarium.app */,
+				CDB89A3A6BEE17DAF8A7C2BB /* ClawdGateway */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		918BDCF477ABA5D9B0BE7D19 = {
+			isa = PBXGroup;
+			children = (
+				D3970F8404911951421393E4 /* ClawdAquarium */,
+				2BD8719B8EC82AB8D1347384 /* ClawdGateway */,
+				86C1274C9E18B033BD98A805 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D3970F8404911951421393E4 /* ClawdAquarium */ = {
+			isa = PBXGroup;
+			children = (
+				0E6BDE510E53BE437CD7CE38 /* Assets.xcassets */,
+				F38CFBD914BF78D915921763 /* Info.plist */,
+				65462E41BFE496185CBB7D16 /* App */,
+				1A8150C2A7D049ED319433E4 /* Models */,
+				F56207358E72F7860BE027B9 /* Scene */,
+				52F56EA60DC05D1EA8821F21 /* Services */,
+				624CDC447D400445F3CE0B57 /* Views */,
+			);
+			path = ClawdAquarium;
+			sourceTree = "<group>";
+		};
+		F56207358E72F7860BE027B9 /* Scene */ = {
+			isa = PBXGroup;
+			children = (
+				7FD80B7979CFF03F536431B7 /* AquariumScene.swift */,
+				400937E2227B2285DC1840B3 /* ClawdNode.swift */,
+				527E5310E321884773694485 /* DecorationNode.swift */,
+				44B886B8E4438730EDF53548 /* SpeechBubbleNode.swift */,
+			);
+			path = Scene;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		718122BA78EC65BFA601DF65 /* ClawdAquarium */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57C81F178966939D97E9F054 /* Build configuration list for PBXNativeTarget "ClawdAquarium" */;
+			buildPhases = (
+				845812A24CA6A280C2917517 /* Sources */,
+				DD29720813A80C7EA65FA682 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClawdAquarium;
+			packageProductDependencies = (
+			);
+			productName = ClawdAquarium;
+			productReference = 31CBD4EB405B88227E347AB7 /* ClawdAquarium.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F03B234B5CDECCC85BB2D470 /* ClawdGateway */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0F8EAF5184EF80D71E463507 /* Build configuration list for PBXNativeTarget "ClawdGateway" */;
+			buildPhases = (
+				0CDEF0103CB9B7D4DD392B28 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ClawdGateway;
+			packageProductDependencies = (
+			);
+			productName = ClawdGateway;
+			productReference = CDB89A3A6BEE17DAF8A7C2BB /* ClawdGateway */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BBF9533148B263FF5E99B0CD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					718122BA78EC65BFA601DF65 = {
+						ProvisioningStyle = Automatic;
+					};
+					F03B234B5CDECCC85BB2D470 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = EE8995F915CA92045BC68092 /* Build configuration list for PBXProject "ClawdAquarium" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 918BDCF477ABA5D9B0BE7D19;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 86C1274C9E18B033BD98A805 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				718122BA78EC65BFA601DF65 /* ClawdAquarium */,
+				F03B234B5CDECCC85BB2D470 /* ClawdGateway */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DD29720813A80C7EA65FA682 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AFE3F32F7A5C53CA1B84708F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0CDEF0103CB9B7D4DD392B28 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4AD999132C8E0E352BF3079 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		845812A24CA6A280C2917517 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF6EFD7A9517AB24604D07B4 /* Agent.swift in Sources */,
+				F43B1124897DF40364B8FA83 /* AquariumContainerView.swift in Sources */,
+				F03C96BB3E2C13D10CE1F349 /* AquariumScene.swift in Sources */,
+				A3AA3B7773E6C59751BC671F /* ClawdAquariumApp.swift in Sources */,
+				CBFFCBD15D437C947630C518 /* ClawdFactory.swift in Sources */,
+				E74B12E64364DBF3213F3DED /* ClawdNode.swift in Sources */,
+				306CFDB7B175B2855FAF894B /* DecorationNode.swift in Sources */,
+				0489433FEC73DF7AE5DC2F25 /* FloatingWindow.swift in Sources */,
+				688C1864D1A7D5D8AEBF5EA3 /* GameState.swift in Sources */,
+				2810C4BBC4D56F88DC5EE664 /* HUDView.swift in Sources */,
+				F9077E82D2ED9872CD6AEA96 /* PermissionDetailView.swift in Sources */,
+				1F2A68E9CD873473C2C4F2B0 /* PermissionRequest.swift in Sources */,
+				A166651171B19C773662F318 /* PermissionResponse.swift in Sources */,
+				3873B1A4F76221E153F7AB3C /* PermissionServer.swift in Sources */,
+				D4659DCFEBD75A701EC0378F /* RewardCalculator.swift in Sources */,
+				E561566089BCAAA43ED2C298 /* ShopItem.swift in Sources */,
+				F3E744B75D9EC24E1E2FEC2E /* ShopView.swift in Sources */,
+				695C80242A8A60DFE4B24D59 /* SpeechBubbleNode.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		200304628776E777BC8EF864 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = ClawdAquarium/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.clawdaquarium.app;
+				PRODUCT_NAME = ClawdAquarium;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		4531CE9C29923D3B07F65D4C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.clawdaquarium.gateway;
+				PRODUCT_NAME = "clawd-gateway";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		88D3521CDFD2BF4E1E5A525B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = ClawdAquarium/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.clawdaquarium.app;
+				PRODUCT_NAME = ClawdAquarium;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		B59AA8C96C7BD3632988067B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.clawdaquarium.gateway;
+				PRODUCT_NAME = "clawd-gateway";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		D395AA54D29EF66F1006048C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		F0FFAE3363CCAE31CA673E15 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0F8EAF5184EF80D71E463507 /* Build configuration list for PBXNativeTarget "ClawdGateway" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4531CE9C29923D3B07F65D4C /* Debug */,
+				B59AA8C96C7BD3632988067B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		57C81F178966939D97E9F054 /* Build configuration list for PBXNativeTarget "ClawdAquarium" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				200304628776E777BC8EF864 /* Debug */,
+				88D3521CDFD2BF4E1E5A525B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EE8995F915CA92045BC68092 /* Build configuration list for PBXProject "ClawdAquarium" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D395AA54D29EF66F1006048C /* Debug */,
+				F0FFAE3363CCAE31CA673E15 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BBF9533148B263FF5E99B0CD /* Project object */;
+}
